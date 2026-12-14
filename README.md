@@ -1,10 +1,10 @@
 <a href="https://chiranthan.tech"><img src="board.svg" width="100%" alt="Chiranthan G. I build robots and drones."></a>
 
-I’m Chiranthan, a final-year electronics student in Bengaluru. The frame, the wiring, the motors and the sensors are my work. For the software I work with AI, and I’d rather say so than hide it.
+I’m Chiranthan G, Chiru for short: a final-year electronics student at BMSIT, Bengaluru, and the founder of HoverParcel. The frame, the wiring, the motors and the sensors are my work. For the software I work with AI, and I’d rather say so than hide it.
 
 Right now I’m building [HoverParcel](https://hoverparcel.in), a drone that takes a delivery order from a web browser, flies by itself and lowers the parcel on a thread.
 
-**Open to robotics, IoT and embedded roles from 2027.** [See how everything was built](https://chiranthan.tech), [write to me](mailto:chirug174@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/chiru2005/).
+**Open to robotics, IoT and embedded roles from 2027.** See how everything was built at [chiranthan.tech](https://chiranthan.tech), [write to me](mailto:chirug174@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/chiru2005/).
 
 ## Some of what I’ve built
 
